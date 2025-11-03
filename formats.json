@@ -1,0 +1,10 @@
+{
+    "SBC": {
+        "url": "https://sbc.anthem.com/dps/searchPage",
+        "dir": "SBC"
+    },
+    "SOB": {
+        "url": "https://plan-summaries.anthem.com/sobdps/sobSearch",
+        "dir": "Plan-Summaries"
+    }
+}
